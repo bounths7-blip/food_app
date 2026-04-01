@@ -1,0 +1,327 @@
+{
+  "menu": [
+    {
+      "id": 1,
+      "name": "ຜັດໄທ",
+      "price": 60000,
+      "category": "ອາຫານຈານດຽວ",
+      "description": "ຜັດເສັ້ນກັບກຸ້ງ ແລະ ຊອດຫວານມັນ",
+      "icon": "🍜"
+    },
+    {
+      "id": 2,
+      "name": "ເຂົ້າຜັດປູ",
+      "price": 70000,
+      "category": "ອາຫານຈານດຽວ",
+      "description": "ເຂົ້າຜັດຫອມໆ ພ້ອມເນື້ອປູ",
+      "icon": "🍚"
+    },
+    {
+      "id": 3,
+      "name": "ເຂົ້າຜັດໝູ",
+      "price": 50000,
+      "category": "ອາຫານຈານດຽວ",
+      "description": "ອິ່ມງ່າຍ ກິນໄດ້ທຸກເວລາ",
+      "icon": "🍛"
+    },
+    {
+      "id": 4,
+      "name": "ຕົ້ມຍຳກຸ້ງ",
+      "price": 80000,
+      "category": "ຕົ້ມ-ແກງ",
+      "description": "ສົ້ມ ເຜັດ ຫອມສະໝຸນໄພ",
+      "icon": "🍲"
+    },
+    {
+      "id": 5,
+      "name": "ຕົ້ມຍຳໄກ່",
+      "price": 65000,
+      "category": "ຕົ້ມ-ແກງ",
+      "description": "ນ້ຳຊຸບເຂັ້ມ ຊົດຄ່ອງ",
+      "icon": "🥣"
+    },
+    {
+      "id": 6,
+      "name": "ແກງປູ",
+      "price": 75000,
+      "category": "ຕົ້ມ-ແກງ",
+      "description": "ແກງປູລົດຊາດຈັດຈ້ານ",
+      "icon": "🦀"
+    },
+    {
+      "id": 7,
+      "name": "ແກງເຫັດ",
+      "price": 45000,
+      "category": "ຕົ້ມ-ແກງ",
+      "description": "ເບົາທ້ອງ ກິນສະບາຍ",
+      "icon": "🍄"
+    },
+    {
+      "id": 8,
+      "name": "ຕຳໝາກຫຸ່ງ",
+      "price": 50000,
+      "category": "ຍຳ-ສະຫຼັດ",
+      "description": "ແຊບແບບລາວ ສົດ ເຜັດ ນົວ",
+      "icon": "🥗"
+    },
+    {
+      "id": 9,
+      "name": "ຍຳທະເລ",
+      "price": 90000,
+      "category": "ຍຳ-ສະຫຼັດ",
+      "description": "ລວມອາຫານທະເລ ກັບນ້ຳຍຳເຂັ້ມ",
+      "icon": "🦐"
+    },
+    {
+      "id": 10,
+      "name": "ໄກ່ທອດ",
+      "price": 55000,
+      "category": "ຂອງທອດ",
+      "description": "ນອກກອບ ໃນນຸ່ມ",
+      "icon": "🍗"
+    },
+    {
+      "id": 11,
+      "name": "ໝູທອດ",
+      "price": 65000,
+      "category": "ຂອງທອດ",
+      "description": "ແຊບກັບແຈ່ວຮ້ອນ",
+      "icon": "🥩"
+    },
+    {
+      "id": 12,
+      "name": "ສະຫຼັດທະເລ",
+      "price": 90000,
+      "category": "ຍຳ-ສະຫຼັດ",
+      "description": "ຜັກສົດກັບອາຫານທະເລ",
+      "icon": "🥬"
+    },
+    {
+      "id": 13,
+      "name": "ເບຍລາວ",
+      "price": 25000,
+      "category": "ເຄື່ອງດື່ມ",
+      "description": "ເບຍເຢັນສຳລັບກິນຄູ່ອາຫານ",
+      "icon": "🍺"
+    },
+    {
+      "id": 14,
+      "name": "ນ້ຳປັ່ນ",
+      "price": 20000,
+      "category": "ເຄື່ອງດື່ມ",
+      "description": "ເຢັນຊື່ນໃຈ",
+      "icon": "🥤"
+    },
+    {
+      "id": 15,
+      "name": "ນ້ຳໝາກພ້າວ",
+      "price": 18000,
+      "category": "ເຄື່ອງດື່ມ",
+      "description": "ຫອມຫວານ ດື່ມງ່າຍ",
+      "icon": "🥥"
+    },
+    {
+      "id": 16,
+      "name": "ເຂົ້າໜຽວ",
+      "price": 10000,
+      "category": "ອາຫານຈານດຽວ",
+      "description": "ອາຫານຄູ່ທຸກເມນູ",
+      "icon": "🍙"
+    }
+  ],
+  "tables": [
+    {
+      "id": 1,
+      "number": 1,
+      "status": "available",
+      "items": [],
+      "total": 0
+    },
+    {
+      "id": 2,
+      "number": 2,
+      "status": "available",
+      "items": [],
+      "total": 0
+    },
+    {
+      "id": 3,
+      "number": 3,
+      "status": "available",
+      "items": [],
+      "total": 0
+    },
+    {
+      "id": 4,
+      "number": 4,
+      "status": "available",
+      "items": [],
+      "total": 0
+    },
+    {
+      "id": 5,
+      "number": 5,
+      "status": "available",
+      "items": [],
+      "total": 0
+    },
+    {
+      "id": 6,
+      "number": 6,
+      "status": "available",
+      "items": [],
+      "total": 0
+    },
+    {
+      "id": 7,
+      "number": 7,
+      "status": "available",
+      "items": [],
+      "total": 0
+    },
+    {
+      "id": 8,
+      "number": 8,
+      "status": "available",
+      "items": [],
+      "total": 0
+    },
+    {
+      "id": 9,
+      "number": 9,
+      "status": "available",
+      "items": [],
+      "total": 0
+    },
+    {
+      "id": 10,
+      "number": 10,
+      "status": "available",
+      "items": [],
+      "total": 0
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "tableId": 1,
+      "tableNumber": 1,
+      "items": [
+        {
+          "id": 1,
+          "name": "ຜັດໄທ",
+          "price": 60000,
+          "quantity": 1
+        }
+      ],
+      "total": 60000,
+      "status": "paid",
+      "isNew": false,
+      "createdAt": "2026-04-01T17:02:26.796955"
+    },
+    {
+      "id": 2,
+      "tableId": 1,
+      "tableNumber": 1,
+      "items": [
+        {
+          "id": 1,
+          "name": "ຜັດໄທ",
+          "price": 60000,
+          "quantity": 1
+        }
+      ],
+      "total": 60000,
+      "status": "paid",
+      "isNew": false,
+      "createdAt": "2026-04-01T17:02:40.549825"
+    },
+    {
+      "id": 3,
+      "tableId": 1,
+      "tableNumber": 1,
+      "items": [
+        {
+          "id": 3,
+          "name": "ເຂົ້າຜັດໝູ",
+          "price": 50000,
+          "quantity": 1
+        }
+      ],
+      "total": 50000,
+      "status": "paid",
+      "isNew": false,
+      "createdAt": "2026-04-01T17:02:45.864655"
+    },
+    {
+      "id": 4,
+      "tableId": 1,
+      "tableNumber": 1,
+      "items": [
+        {
+          "id": 16,
+          "name": "ເຂົ້າໜຽວ",
+          "price": 10000,
+          "quantity": 1
+        }
+      ],
+      "total": 10000,
+      "status": "paid",
+      "isNew": false,
+      "createdAt": "2026-04-01T17:02:58.178868"
+    },
+    {
+      "id": 5,
+      "tableId": 2,
+      "tableNumber": 2,
+      "items": [
+        {
+          "id": 16,
+          "name": "ເຂົ້າໜຽວ",
+          "price": 10000,
+          "quantity": 1
+        },
+        {
+          "id": 3,
+          "name": "ເຂົ້າຜັດໝູ",
+          "price": 50000,
+          "quantity": 1
+        },
+        {
+          "id": 2,
+          "name": "ເຂົ້າຜັດປູ",
+          "price": 70000,
+          "quantity": 1
+        },
+        {
+          "id": 1,
+          "name": "ຜັດໄທ",
+          "price": 60000,
+          "quantity": 1
+        }
+      ],
+      "total": 190000,
+      "status": "paid",
+      "isNew": false,
+      "createdAt": "2026-04-01T17:10:56.476647"
+    },
+    {
+      "id": 6,
+      "tableId": 2,
+      "tableNumber": 2,
+      "items": [
+        {
+          "id": 16,
+          "name": "ເຂົ້າໜຽວ",
+          "price": 10000,
+          "quantity": 1
+        }
+      ],
+      "total": 10000,
+      "status": "paid",
+      "isNew": false,
+      "createdAt": "2026-04-01T17:12:28.015305"
+    }
+  ],
+  "nextOrderId": 7
+}
